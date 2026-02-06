@@ -1,0 +1,49 @@
+# =========================
+# Python & Anaconda
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment (Anaconda / venv)
+env/
+venv/
+.venv/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# Data (DO NOT COMMIT)
+# =========================
+data/raw/
+data/processed/
+
+# =========================
+# Models & Experiments
+# =========================
+models/saved_model/
+models/checkpoints/
+experiments/
+logs/
+
+# =========================
+# Reports (optional)
+# =========================
+reports/figures/*.png
+
+# =========================
+# OS / IDE
+# =========================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =========================
+# Environment files
+# =========================
+.env
